@@ -1,5 +1,5 @@
 # SimpleCPU  
-Designing, simulating, and implementing a Simple RISC Computer  
+A 32-bit RISC CPU written in Verilog, with an ALU, control unit, memory and testbenches.  
 
 ---
 
